@@ -1,30 +1,23 @@
-- repo: wakemeops
-  subrepo: terminal
+- repo: chocolatey
   binname: chezmoi
   visiblename: chezmoi
-  version: 2.63.0
-  origversion: 2.63.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: chezmoi
+  version: 2.74.2
+  origversion: null
+  status: newest
+  summary: Manage your dotfiles across multiple diverse machines, securely.
+- repo: debian_14
+  subrepo: forky/main
+  srcname: chezmoi
+  binnames:
+    - chezmoi
   visiblename: chezmoi
-  version: 2.62.7
-  origversion: 2.62.7-1~ops2deb
-  status: legacy
+  version: 2.74.1
+  origversion: 2.74.1-1
+  status: outdated
   maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: chezmoi
-  visiblename: chezmoi
-  version: 2.62.6
-  origversion: 2.62.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
+    - daniel@debian.org
+  categories:
+    - vcs
 - repo: aerynos
   srcname: chezmoi
   visiblename: chezmoi
@@ -32,6 +25,19 @@
   origversion: null
   status: outdated
   summary: Manage your dotfiles across multiple machines
+  licenses:
+    - MIT
+- repo: alpine_3_17
+  subrepo: community
+  srcname: chezmoi
+  binname: chezmoi-bash-completion
+  visiblename: chezmoi-bash-completion
+  version: 2.27.1
+  origversion: 2.27.1-r4
+  status: outdated
+  summary: Bash completions for chezmoi
+  maintainers:
+    - kdaudt@alpinelinux.org
   licenses:
     - MIT
 - repo: alpine_3_17
@@ -69,19 +75,6 @@
   origversion: 2.27.1-r4
   status: outdated
   summary: Manage your dotfiles across multiple machines, securely.
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: chezmoi
-  binname: chezmoi-bash-completion
-  visiblename: chezmoi-bash-completion
-  version: 2.27.1
-  origversion: 2.27.1-r4
-  status: outdated
-  summary: Bash completions for chezmoi
   maintainers:
     - kdaudt@alpinelinux.org
   licenses:
@@ -586,9 +579,9 @@
   srcname: chezmoi
   binname: chezmoi
   visiblename: chezmoi
-  version: 2.74.1
-  origversion: 2.74.1-r0
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-r0
+  status: newest
   summary: Dotfiles manager
   licenses:
     - MIT
@@ -597,9 +590,9 @@
   srcname: chezmoi
   binname: chezmoi-bashcomp
   visiblename: chezmoi-bashcomp
-  version: 2.74.1
-  origversion: 2.74.1-r0
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-r0
+  status: newest
   summary: Dotfiles manager (bash completions)
   licenses:
     - MIT
@@ -608,9 +601,9 @@
   srcname: chezmoi
   binname: chezmoi-doc
   visiblename: chezmoi-doc
-  version: 2.74.1
-  origversion: 2.74.1-r0
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-r0
+  status: newest
   summary: Dotfiles manager (documentation)
   licenses:
     - MIT
@@ -619,9 +612,9 @@
   srcname: chezmoi
   binname: chezmoi-fishcomp
   visiblename: chezmoi-fishcomp
-  version: 2.74.1
-  origversion: 2.74.1-r0
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-r0
+  status: newest
   summary: Dotfiles manager (fish completions)
   licenses:
     - MIT
@@ -630,32 +623,12 @@
   srcname: chezmoi
   binname: chezmoi-zshcomp
   visiblename: chezmoi-zshcomp
-  version: 2.74.1
-  origversion: 2.74.1-r0
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-r0
+  status: newest
   summary: Dotfiles manager (zsh completions)
   licenses:
     - MIT
-- repo: chocolatey
-  binname: chezmoi
-  visiblename: chezmoi
-  version: 2.74.1
-  origversion: null
-  status: outdated
-  summary: Manage your dotfiles across multiple diverse machines, securely.
-- repo: debian_14
-  subrepo: forky/main
-  srcname: chezmoi
-  binnames:
-    - chezmoi
-  visiblename: chezmoi
-  version: 2.74.1
-  origversion: 2.74.1-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - vcs
 - repo: debian_unstable
   subrepo: sid/main
   srcname: chezmoi
@@ -697,6 +670,15 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1
   categories:
     - Unspecified
+- repo: wakemeops
+  subrepo: terminal
+  binname: chezmoi
+  visiblename: chezmoi
+  version: 2.69.1
+  origversion: 2.69.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: epel_10
   srcname: chezmoi
   binnames:
@@ -744,29 +726,6 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: nix_stable_24_11
-  srcname: chezmoi
-  visiblename: chezmoi
-  version: 2.53.1
-  origversion: null
-  status: outdated
-  summary: Manage your dotfiles across multiple machines, securely
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - MIT
-- repo: terra_41
-  srcname: chezmoi
-  binname: chezmoi-debugsource
-  visiblename: chezmoi-debugsource
-  version: 2.59.1
-  origversion: 2.59.1-1.fc41
-  status: outdated
-  summary: Debug sources for package chezmoi
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
 - repo: fedora_43
   subrepo: release
   srcname: chezmoi
@@ -831,22 +790,17 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
+- repo: openindiana
+  subrepo: hipster
   srcname: chezmoi
-  binnames:
-    - chezmoi
-    - chezmoi-debuginfo
-    - chezmoi-debugsource
+  binname: application/chezmoi
   visiblename: chezmoi
-  version: 2.72.0
-  origversion: 2.72.0-1.fc45
-  status: legacy
-  summary: Manage your dotfiles across multiple diverse machines
-  licenses:
-    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1
+  version: 2.34.2
+  origversion: null
+  status: outdated
+  summary: Manage your dotfiles across multiple diverse machines, securely.
   categories:
-    - Unspecified
+    - Applications/System Utilities
 - repo: fedora_45
   subrepo: updates
   srcname: chezmoi
@@ -858,6 +812,22 @@
   version: 2.73.0
   origversion: 2.73.0-1.fc45
   status: outdated
+  summary: Manage your dotfiles across multiple diverse machines
+  licenses:
+    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: chezmoi
+  binnames:
+    - chezmoi
+    - chezmoi-debuginfo
+    - chezmoi-debugsource
+  visiblename: chezmoi
+  version: 2.72.0
+  origversion: 2.72.0-1.fc45
+  status: legacy
   summary: Manage your dotfiles across multiple diverse machines
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1
@@ -883,9 +853,9 @@
   srcname: sysutils/chezmoi
   binname: chezmoi
   visiblename: sysutils/chezmoi
-  version: 2.73.0
-  origversion: 2.73.0_3
-  status: outdated
+  version: 2.74.2
+  origversion: null
+  status: newest
   summary: Manage your dotfiles across multiple diverse machines, securely
   maintainers:
     - samir@noir.im
@@ -908,17 +878,6 @@
     - MPL-2.0
   categories:
     - app-admin
-- repo: nix_stable_25_05
-  srcname: chezmoi
-  visiblename: chezmoi
-  version: 2.62.3
-  origversion: null
-  status: outdated
-  summary: Manage your dotfiles across multiple machines, securely
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: gentoo_ovl_guru
   srcname: app-admin/chezmoi
   visiblename: app-admin/chezmoi
@@ -1069,9 +1028,9 @@
   srcname: chezmoi
   binname: chezmoi
   visiblename: chezmoi
-  version: 2.74.1
-  origversion: 2.74.1-1
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2-1
+  status: newest
   summary: Manage your dotfiles across multiple machines
   licenses:
     - MIT
@@ -1095,6 +1054,28 @@
   summary: Manage your dotfiles across multiple machines, securely
   maintainers:
     - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: chezmoi
+  visiblename: chezmoi
+  version: 2.53.1
+  origversion: null
+  status: outdated
+  summary: Manage your dotfiles across multiple machines, securely
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: chezmoi
+  visiblename: chezmoi
+  version: 2.62.3
+  origversion: null
+  status: outdated
+  summary: Manage your dotfiles across multiple machines, securely
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: nix_stable_25_11
@@ -1122,9 +1103,9 @@
 - repo: nix_unstable
   srcname: chezmoi
   visiblename: chezmoi
-  version: 2.74.1
+  version: 2.74.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Manage your dotfiles across multiple machines, securely
   maintainers:
     - kamadorueda@gmail.com
@@ -1134,25 +1115,14 @@
   srcname: sysutils/chezmoi
   binname: chezmoi
   visiblename: sysutils/chezmoi
-  version: 2.74.1
+  version: 2.74.2
   origversion: null
-  status: outdated
+  status: newest
   summary: dotfiles manager across multiple diverse machines
   maintainers:
     - ports@openbsd.org
   categories:
     - sysutils
-- repo: openindiana
-  subrepo: hipster
-  srcname: chezmoi
-  binname: application/chezmoi
-  visiblename: chezmoi
-  version: 2.34.2
-  origversion: null
-  status: outdated
-  summary: Manage your dotfiles across multiple diverse machines, securely.
-  categories:
-    - Applications/System Utilities
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: chezmoi
@@ -1347,6 +1317,18 @@
     - MIT
   categories:
     - Development/Debug
+- repo: terra_41
+  srcname: chezmoi
+  binname: chezmoi-debugsource
+  visiblename: chezmoi-debugsource
+  version: 2.59.1
+  origversion: 2.59.1-1.fc41
+  status: outdated
+  summary: Debug sources for package chezmoi
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
 - repo: terra_rawhide
   srcname: chezmoi
   binname: chezmoi
@@ -1473,14 +1455,23 @@
   srcname: chezmoi
   binname: chezmoi
   visiblename: chezmoi
-  version: 2.74.1
-  origversion: 2.74.1_1
-  status: outdated
+  version: 2.74.2
+  origversion: 2.74.2_1
+  status: newest
   summary: Manage your dotfiles across multiple machines, securely
   maintainers:
     - void@placeviolette.net
   licenses:
     - MIT
+- repo: wakemeops
+  subrepo: terminal
+  binname: chezmoi
+  visiblename: chezmoi
+  version: 2.65.0
+  origversion: 2.65.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: vylen
   subrepo: extra
   srcname: chezmoi
@@ -1515,15 +1506,6 @@
   visiblename: chezmoi
   version: 2.69.3
   origversion: 2.69.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: chezmoi
-  visiblename: chezmoi
-  version: 2.69.1
-  origversion: 2.69.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1612,15 +1594,6 @@
   subrepo: terminal
   binname: chezmoi
   visiblename: chezmoi
-  version: 2.65.0
-  origversion: 2.65.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: chezmoi
-  visiblename: chezmoi
   version: 2.64.0
   origversion: 2.64.0-1~ops2deb
   status: legacy
@@ -1632,6 +1605,33 @@
   visiblename: chezmoi
   version: 2.63.1
   origversion: 2.63.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: chezmoi
+  visiblename: chezmoi
+  version: 2.63.0
+  origversion: 2.63.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: chezmoi
+  visiblename: chezmoi
+  version: 2.62.7
+  origversion: 2.62.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: chezmoi
+  visiblename: chezmoi
+  version: 2.62.6
+  origversion: 2.62.6-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
