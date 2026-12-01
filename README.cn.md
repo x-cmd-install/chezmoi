@@ -48,22 +48,22 @@ x install chezmoi
 
 ## 流行度
 
-- **Star**: 22,404 · **Fork**: 703 · **开放 issue**: 1,809 · **贡献者**: 239
+- **Star**: 22,423 · **Fork**: 704 · **开放 issue**: 1,810 · **贡献者**: 239
 
 ## 累计统计
 
-- **发布数**: 265 · **已合并 PR**: 2614 · **开放 PR**: 5 · **已关闭 issue**: 1761 · **开放 issue**: 48 · **提交数**: 6027
+- **发布数**: 265 · **已合并 PR**: 2614 · **开放 PR**: 5 · **已关闭 issue**: 1761 · **开放 issue**: 49 · **提交数**: 6027
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 30 | 1 | 7 | 3 | 61 |
-| last60d | 2026-10-01 | 6 | 63 | 3 | 12 | 7 | 135 |
-| 90d | 2026-09-01 | 8 | 77 | 3 | 17 | 7 | 168 |
-| last180d | 2026-06-03 | 13 | 132 | 5 | 44 | 10 | 305 |
-| 360d | 2025-12-05 | 24 | 237 | 5 | 126 | 21 | 517 |
-| last720d | 2024-12-10 | 51 | 506 | 5 | 324 | 31 | 1113 |
+| 30d | 2026-11-01 | 3 | 30 | 1 | 7 | 4 | 61 |
+| last60d | 2026-10-02 | 6 | 62 | 3 | 12 | 7 | 135 |
+| 90d | 2026-09-02 | 8 | 74 | 3 | 17 | 8 | 168 |
+| last180d | 2026-06-04 | 12 | 132 | 5 | 44 | 11 | 305 |
+| 360d | 2025-12-06 | 24 | 237 | 5 | 125 | 22 | 517 |
+| last720d | 2024-12-11 | 51 | 505 | 5 | 323 | 32 | 1111 |
 
 ## Release 资产
 
@@ -180,22 +180,6 @@ x install chezmoi
 | [chezmoi_2.74.2_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_2.74.2_windows_i386.zip.sbom.json) | 275.3 KiB | `native/win/x64` |
 | [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.74.2/chezmoi_cosign.pub) | 178 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/chezmoi) 上共有 **165** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**82** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.74.1` | ⚠️ outdated |
-| Debian 14 | `2.74.1` | ⚠️ outdated |
-| Arch | `2.74.2` | ✅ latest |
-| Homebrew | `2.74.2` | ✅ latest |
-| Fedora rawhide | `2.73.0` | ⚠️ outdated |
-| Nix unstable | `2.74.2` | ✅ latest |
-| Void | `2.74.2` | ✅ latest |
-| Alpine edge | `2.74.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.74.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `chezmoi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -205,4 +189,4 @@ chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:39:20Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:22:11Z._
