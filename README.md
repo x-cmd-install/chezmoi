@@ -14,11 +14,11 @@ x install chezmoi
 
 ## Code insight
 
-Total: **45,431** lines of code across **330** files in the top 5 languages.
+Total: **45,562** lines of code across **330** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,111 | 2,316 | 4,184 | 298 |
+| Go | 41,242 | 2,336 | 4,178 | 298 |
 | Yaml | 1,764 | 0 | 8 | 5 |
 | Sh | 808 | 49 | 122 | 10 |
 | PowerShell | 372 | 89 | 85 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.74.2` (2026-11-22)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-02
 - **Assets in release**: 110
 
 ## Popularity
 
-- **Stars**: 22,423 · **Forks**: 704 · **Open issues**: 1,810 · **Contributors**: 239
+- **Stars**: 22,437 · **Forks**: 705 · **Open issues**: 1,810 · **Contributors**: 239
 
 ## Totals (cumulative)
 
-- **Releases**: 265 · **Merged PRs**: 2614 · **Open PRs**: 5 · **Closed issues**: 1761 · **Open issues**: 49 · **Commits**: 6027
+- **Releases**: 265 · **Merged PRs**: 2617 · **Open PRs**: 5 · **Closed issues**: 1761 · **Open issues**: 49 · **Commits**: 6034
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 30 | 1 | 7 | 4 | 61 |
-| last60d | 2026-10-02 | 6 | 62 | 3 | 12 | 7 | 135 |
-| 90d | 2026-09-02 | 8 | 74 | 3 | 17 | 8 | 168 |
-| last180d | 2026-06-04 | 12 | 132 | 5 | 44 | 11 | 305 |
-| 360d | 2025-12-06 | 24 | 237 | 5 | 125 | 22 | 517 |
-| last720d | 2024-12-11 | 51 | 505 | 5 | 323 | 32 | 1111 |
+| 30d | 2026-11-02 | 2 | 31 | 1 | 6 | 4 | 68 |
+| last60d | 2026-10-03 | 6 | 65 | 3 | 12 | 7 | 142 |
+| 90d | 2026-09-03 | 8 | 76 | 3 | 17 | 8 | 175 |
+| last180d | 2026-06-05 | 12 | 135 | 5 | 43 | 11 | 312 |
+| 360d | 2025-12-07 | 24 | 237 | 5 | 124 | 22 | 524 |
+| last720d | 2024-12-12 | 51 | 507 | 5 | 323 | 32 | 1114 |
 
 ## Release assets
 
@@ -189,4 +189,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:22:10Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:45:31Z._
