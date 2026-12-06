@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.74.2` (2026-11-22)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 110
 
 ## Popularity
 
-- **Stars**: 22,453 · **Forks**: 707 · **Open issues**: 1,813 · **Contributors**: 239
+- **Stars**: 22,464 · **Forks**: 706 · **Open issues**: 1,813 · **Contributors**: 239
 
 ## Totals (cumulative)
 
-- **Releases**: 265 · **Merged PRs**: 2622 · **Open PRs**: 6 · **Closed issues**: 1763 · **Open issues**: 50 · **Commits**: 6041
+- **Releases**: 265 · **Merged PRs**: 2623 · **Open PRs**: 7 · **Closed issues**: 1763 · **Open issues**: 50 · **Commits**: 6044
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 36 | 2 | 7 | 6 | 75 |
-| last60d | 2026-10-06 | 6 | 68 | 4 | 13 | 8 | 149 |
-| 90d | 2026-09-06 | 8 | 79 | 4 | 19 | 9 | 182 |
-| last180d | 2026-06-08 | 12 | 138 | 6 | 42 | 12 | 319 |
-| 360d | 2025-12-10 | 24 | 238 | 6 | 124 | 23 | 531 |
-| last720d | 2024-12-15 | 50 | 511 | 6 | 325 | 33 | 1117 |
+| 30d | 2026-11-06 | 2 | 35 | 3 | 6 | 6 | 78 |
+| last60d | 2026-10-07 | 6 | 69 | 5 | 13 | 8 | 152 |
+| 90d | 2026-09-07 | 8 | 79 | 5 | 19 | 9 | 185 |
+| last180d | 2026-06-09 | 12 | 139 | 7 | 42 | 12 | 322 |
+| 360d | 2025-12-11 | 23 | 239 | 7 | 122 | 23 | 534 |
+| last720d | 2024-12-16 | 50 | 512 | 7 | 325 | 33 | 1120 |
 
 ## Release assets
 
@@ -189,4 +189,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:01Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:27:46Z._
