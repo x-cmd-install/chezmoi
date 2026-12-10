@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,503 · **Forks**: 708 · **Open issues**: 1,814 · **Contributors**: 241
+- **Stars**: 22,516 · **Forks**: 708 · **Open issues**: 1,814 · **Contributors**: 241
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 36 | 2 | 6 | 5 | 73 |
-| last60d | 2026-10-10 | 7 | 65 | 4 | 15 | 6 | 142 |
-| 90d | 2026-09-10 | 9 | 84 | 4 | 20 | 8 | 192 |
-| last180d | 2026-06-12 | 13 | 144 | 6 | 43 | 11 | 335 |
-| 360d | 2025-12-14 | 24 | 242 | 6 | 123 | 22 | 541 |
-| last720d | 2024-12-19 | 51 | 516 | 6 | 324 | 32 | 1131 |
+| 30d | 2026-11-10 | 3 | 35 | 2 | 6 | 5 | 73 |
+| last60d | 2026-10-11 | 7 | 65 | 4 | 15 | 6 | 142 |
+| 90d | 2026-09-11 | 9 | 84 | 4 | 20 | 8 | 192 |
+| last180d | 2026-06-13 | 13 | 144 | 6 | 43 | 11 | 335 |
+| 360d | 2025-12-15 | 24 | 242 | 6 | 123 | 22 | 541 |
+| last720d | 2024-12-20 | 51 | 514 | 6 | 323 | 32 | 1130 |
 
 ## Release assets
 
@@ -182,17 +182,17 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **166** distros on [repology.org](https://repology.org/project/chezmoi). **5** are ✅ on the latest upstream release, **104** are ⚠️ on an older version.
+Reported by **166** distros on [repology.org](https://repology.org/project/chezmoi). **12** are ✅ on the latest upstream release, **97** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Debian unstable | `2.74.2` | ⚠️ outdated |
 | Debian 14 | `2.74.1` | ⚠️ outdated |
 | Arch | `2.75.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `2.73.0` | ⚠️ outdated |
+| Homebrew | `2.75.0` | ✅ latest |
+| Fedora rawhide | `2.75.0` | ✅ latest |
 | Nix unstable | `2.74.2` | ⚠️ outdated |
-| Void | `2.74.2` | ⚠️ outdated |
+| Void | `2.75.0` | ✅ latest |
 | Alpine edge | `2.74.2` | ⚠️ outdated |
 | openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
 
@@ -205,4 +205,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:19:56Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:02:28Z._
