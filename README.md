@@ -14,12 +14,12 @@ x install chezmoi
 
 ## Code insight
 
-Total: **45,588** lines of code across **331** files in the top 5 languages.
+Total: **45,597** lines of code across **331** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,242 | 2,341 | 4,183 | 299 |
-| Yaml | 1,791 | 0 | 8 | 5 |
+| Go | 41,242 | 2,340 | 4,183 | 299 |
+| Yaml | 1,800 | 0 | 8 | 5 |
 | Sh | 808 | 50 | 122 | 10 |
 | PowerShell | 372 | 89 | 85 | 2 |
 | Svg | 358 | 15 | 0 | 15 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.75.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 110
 
 ## Popularity
 
-- **Stars**: 22,516 · **Forks**: 708 · **Open issues**: 1,814 · **Contributors**: 241
+- **Stars**: 22,529 · **Forks**: 710 · **Open issues**: 1,814 · **Contributors**: 241
 
 ## Totals (cumulative)
 
-- **Releases**: 266 · **Merged PRs**: 2628 · **Open PRs**: 6 · **Closed issues**: 1765 · **Open issues**: 49 · **Commits**: 6058
+- **Releases**: 266 · **Merged PRs**: 2629 · **Open PRs**: 6 · **Closed issues**: 1765 · **Open issues**: 49 · **Commits**: 6060
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 35 | 2 | 6 | 5 | 73 |
-| last60d | 2026-10-11 | 7 | 65 | 4 | 15 | 6 | 142 |
-| 90d | 2026-09-11 | 9 | 84 | 4 | 20 | 8 | 192 |
-| last180d | 2026-06-13 | 13 | 144 | 6 | 43 | 11 | 335 |
-| 360d | 2025-12-15 | 24 | 242 | 6 | 123 | 22 | 541 |
-| last720d | 2024-12-20 | 51 | 514 | 6 | 323 | 32 | 1130 |
+| 30d | 2026-11-11 | 2 | 36 | 2 | 6 | 4 | 75 |
+| last60d | 2026-10-12 | 6 | 66 | 4 | 14 | 6 | 144 |
+| 90d | 2026-09-12 | 9 | 84 | 4 | 20 | 8 | 194 |
+| last180d | 2026-06-14 | 13 | 145 | 6 | 43 | 11 | 337 |
+| 360d | 2025-12-16 | 24 | 243 | 6 | 122 | 22 | 543 |
+| last720d | 2024-12-21 | 51 | 515 | 6 | 322 | 31 | 1132 |
 
 ## Release assets
 
@@ -182,7 +182,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **166** distros on [repology.org](https://repology.org/project/chezmoi). **12** are ✅ on the latest upstream release, **97** are ⚠️ on an older version.
+Reported by **166** distros on [repology.org](https://repology.org/project/chezmoi). **13** are ✅ on the latest upstream release, **96** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -205,4 +205,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:02:28Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:10:53Z._
