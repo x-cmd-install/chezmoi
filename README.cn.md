@@ -26,11 +26,11 @@ x install chezmoi
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.5 / 10**
+总评分: **6.4 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 2/17 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 2/22 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ x install chezmoi
 ## 发布
 
 - **最新版本**: `v2.75.0` (2026-12-09)
-- **最近提交**: 2026-12-10
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 110 个
 
 ## 流行度
 
-- **Star**: 22,552 · **Fork**: 710 · **开放 issue**: 1,814 · **贡献者**: 241
+- **Star**: 22,564 · **Fork**: 709 · **开放 issue**: 1,815 · **贡献者**: 241
 
 ## 累计统计
 
-- **发布数**: 266 · **已合并 PR**: 2629 · **开放 PR**: 6 · **已关闭 issue**: 1765 · **开放 issue**: 49 · **提交数**: 6060
+- **发布数**: 266 · **已合并 PR**: 2630 · **开放 PR**: 6 · **已关闭 issue**: 1765 · **开放 issue**: 50 · **提交数**: 6062
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 34 | 2 | 6 | 4 | 59 |
-| last60d | 2026-10-14 | 6 | 62 | 4 | 14 | 6 | 133 |
-| 90d | 2026-09-14 | 8 | 84 | 4 | 20 | 8 | 186 |
-| last180d | 2026-06-16 | 13 | 142 | 6 | 42 | 11 | 327 |
-| 360d | 2025-12-18 | 24 | 242 | 6 | 122 | 22 | 535 |
-| last720d | 2024-12-23 | 51 | 513 | 6 | 320 | 31 | 1125 |
+| 30d | 2026-11-14 | 2 | 34 | 2 | 6 | 5 | 61 |
+| last60d | 2026-10-15 | 6 | 62 | 4 | 13 | 7 | 135 |
+| 90d | 2026-09-15 | 8 | 85 | 4 | 20 | 9 | 188 |
+| last180d | 2026-06-17 | 13 | 143 | 6 | 42 | 12 | 329 |
+| 360d | 2025-12-19 | 24 | 243 | 6 | 121 | 23 | 537 |
+| last720d | 2024-12-24 | 51 | 514 | 6 | 320 | 32 | 1123 |
 
 ## Release 资产
 
@@ -189,4 +189,4 @@ chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:24:34Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:47:45Z._

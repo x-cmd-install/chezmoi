@@ -26,11 +26,11 @@ Total: **45,597** lines of code across **331** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.5 / 10**
+Overall score: **6.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 2/17 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 2/22 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.75.0` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-13
 - **Assets in release**: 110
 
 ## Popularity
 
-- **Stars**: 22,552 · **Forks**: 710 · **Open issues**: 1,814 · **Contributors**: 241
+- **Stars**: 22,564 · **Forks**: 709 · **Open issues**: 1,815 · **Contributors**: 241
 
 ## Totals (cumulative)
 
-- **Releases**: 266 · **Merged PRs**: 2629 · **Open PRs**: 6 · **Closed issues**: 1765 · **Open issues**: 49 · **Commits**: 6060
+- **Releases**: 266 · **Merged PRs**: 2630 · **Open PRs**: 6 · **Closed issues**: 1765 · **Open issues**: 50 · **Commits**: 6062
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 34 | 2 | 6 | 4 | 59 |
-| last60d | 2026-10-14 | 6 | 62 | 4 | 14 | 6 | 133 |
-| 90d | 2026-09-14 | 8 | 84 | 4 | 20 | 8 | 186 |
-| last180d | 2026-06-16 | 13 | 142 | 6 | 42 | 11 | 327 |
-| 360d | 2025-12-18 | 24 | 242 | 6 | 122 | 22 | 535 |
-| last720d | 2024-12-23 | 51 | 513 | 6 | 320 | 31 | 1125 |
+| 30d | 2026-11-14 | 2 | 34 | 2 | 6 | 5 | 61 |
+| last60d | 2026-10-15 | 6 | 62 | 4 | 13 | 7 | 135 |
+| 90d | 2026-09-15 | 8 | 85 | 4 | 20 | 9 | 188 |
+| last180d | 2026-06-17 | 13 | 143 | 6 | 42 | 12 | 329 |
+| 360d | 2025-12-19 | 24 | 243 | 6 | 121 | 23 | 537 |
+| last720d | 2024-12-24 | 51 | 514 | 6 | 320 | 32 | 1123 |
 
 ## Release assets
 
@@ -189,4 +189,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:24:34Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:47:43Z._
