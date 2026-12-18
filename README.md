@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,597 · **Forks**: 710 · **Open issues**: 1,816 · **Contributors**: 241
+- **Stars**: 22,609 · **Forks**: 712 · **Open issues**: 1,816 · **Contributors**: 241
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 34 | 3 | 5 | 6 | 64 |
-| last60d | 2026-10-18 | 5 | 61 | 5 | 13 | 8 | 138 |
-| 90d | 2026-09-18 | 8 | 86 | 5 | 19 | 10 | 191 |
-| last180d | 2026-06-20 | 13 | 145 | 7 | 41 | 13 | 332 |
-| 360d | 2025-12-22 | 24 | 241 | 7 | 119 | 24 | 540 |
-| last720d | 2024-12-27 | 51 | 515 | 7 | 320 | 33 | 1126 |
+| 30d | 2026-11-18 | 2 | 34 | 3 | 5 | 6 | 64 |
+| last60d | 2026-10-19 | 5 | 61 | 4 | 13 | 8 | 138 |
+| 90d | 2026-09-19 | 8 | 86 | 5 | 19 | 10 | 191 |
+| last180d | 2026-06-21 | 13 | 145 | 7 | 41 | 13 | 332 |
+| 360d | 2025-12-23 | 24 | 240 | 7 | 117 | 24 | 540 |
+| last720d | 2024-12-28 | 51 | 514 | 7 | 320 | 33 | 1126 |
 
 ## Release assets
 
@@ -189,4 +189,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:15:33Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:11:10Z._
