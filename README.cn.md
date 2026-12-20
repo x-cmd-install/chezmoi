@@ -48,7 +48,7 @@ x install chezmoi
 
 ## 流行度
 
-- **Star**: 22,617 · **Fork**: 711 · **开放 issue**: 1,817 · **贡献者**: 241
+- **Star**: 22,632 · **Fork**: 712 · **开放 issue**: 1,817 · **贡献者**: 241
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install chezmoi
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 33 | 3 | 4 | 7 | 64 |
-| last60d | 2026-10-20 | 5 | 60 | 4 | 13 | 9 | 138 |
-| 90d | 2026-09-20 | 8 | 85 | 5 | 18 | 11 | 191 |
-| last180d | 2026-06-22 | 13 | 143 | 7 | 41 | 14 | 332 |
-| 360d | 2025-12-24 | 24 | 240 | 7 | 115 | 25 | 540 |
-| last720d | 2024-12-29 | 51 | 512 | 7 | 320 | 34 | 1124 |
+| 30d | 2026-11-20 | 2 | 33 | 3 | 4 | 6 | 64 |
+| last60d | 2026-10-21 | 4 | 59 | 4 | 12 | 9 | 138 |
+| 90d | 2026-09-21 | 8 | 85 | 5 | 18 | 11 | 191 |
+| last180d | 2026-06-23 | 13 | 143 | 7 | 41 | 14 | 332 |
+| 360d | 2025-12-25 | 24 | 240 | 7 | 115 | 25 | 540 |
+| last720d | 2024-12-30 | 51 | 512 | 7 | 319 | 34 | 1118 |
 
 ## Release 资产
 
@@ -180,22 +180,6 @@ x install chezmoi
 | [chezmoi_2.75.0_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip.sbom.json) | 273.7 KiB | `native/win/x64` |
 | [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_cosign.pub) | 178 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/chezmoi) 上共有 **166** 个发行版报告此项目。**30** 个 ✅ 已是最新上游版本，**78** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.75.0` | ✅ latest |
-| Debian 14 | `2.74.1` | ⚠️ outdated |
-| Arch | `2.75.0` | ✅ latest |
-| Homebrew | `2.75.0` | ✅ latest |
-| Fedora rawhide | `2.75.0` | ✅ latest |
-| Nix unstable | `2.74.2` | ⚠️ outdated |
-| Void | `2.75.0` | ✅ latest |
-| Alpine edge | `2.75.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
-
 ## 改进这些数据
 
 chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `chezmoi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -205,4 +189,4 @@ chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:10:42Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T04:55:29Z._

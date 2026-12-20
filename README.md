@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,617 · **Forks**: 711 · **Open issues**: 1,817 · **Contributors**: 241
+- **Stars**: 22,632 · **Forks**: 712 · **Open issues**: 1,817 · **Contributors**: 241
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 33 | 3 | 4 | 7 | 64 |
-| last60d | 2026-10-20 | 5 | 60 | 4 | 13 | 9 | 138 |
-| 90d | 2026-09-20 | 8 | 85 | 5 | 18 | 11 | 191 |
-| last180d | 2026-06-22 | 13 | 143 | 7 | 41 | 14 | 332 |
-| 360d | 2025-12-24 | 24 | 240 | 7 | 115 | 25 | 540 |
-| last720d | 2024-12-29 | 51 | 512 | 7 | 320 | 34 | 1124 |
+| 30d | 2026-11-20 | 2 | 33 | 3 | 4 | 6 | 64 |
+| last60d | 2026-10-21 | 4 | 59 | 4 | 12 | 9 | 138 |
+| 90d | 2026-09-21 | 8 | 85 | 5 | 18 | 11 | 191 |
+| last180d | 2026-06-23 | 13 | 143 | 7 | 41 | 14 | 332 |
+| 360d | 2025-12-25 | 24 | 240 | 7 | 115 | 25 | 540 |
+| last720d | 2024-12-30 | 51 | 512 | 7 | 319 | 34 | 1118 |
 
 ## Release assets
 
@@ -180,22 +180,6 @@ Lowest-scoring checks:
 | [chezmoi_2.75.0_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip.sbom.json) | 273.7 KiB | `native/win/x64` |
 | [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_cosign.pub) | 178 B | `other` |
 
-## Distribution status
-
-Reported by **166** distros on [repology.org](https://repology.org/project/chezmoi). **30** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.75.0` | ✅ latest |
-| Debian 14 | `2.74.1` | ⚠️ outdated |
-| Arch | `2.75.0` | ✅ latest |
-| Homebrew | `2.75.0` | ✅ latest |
-| Fedora rawhide | `2.75.0` | ✅ latest |
-| Nix unstable | `2.74.2` | ⚠️ outdated |
-| Void | `2.75.0` | ✅ latest |
-| Alpine edge | `2.75.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chezmoi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -205,4 +189,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:10:41Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:55:28Z._
