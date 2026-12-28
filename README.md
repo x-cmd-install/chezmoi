@@ -14,11 +14,11 @@ x install chezmoi
 
 ## Code insight
 
-Total: **46,670** lines of code across **334** files in the top 5 languages.
+Total: **46,803** lines of code across **334** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 42,059 | 2,412 | 4,230 | 301 |
+| Go | 42,192 | 2,424 | 4,244 | 301 |
 | Yaml | 2,044 | 0 | 8 | 6 |
 | Sh | 818 | 52 | 122 | 10 |
 | PowerShell | 372 | 89 | 85 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.75.0` (2026-12-09)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 110
 
 ## Popularity
 
-- **Stars**: 22,697 · **Forks**: 710 · **Open issues**: 1,820 · **Contributors**: 242
+- **Stars**: 22,703 · **Forks**: 710 · **Open issues**: 1,820 · **Contributors**: 242
 
 ## Totals (cumulative)
 
-- **Releases**: 266 · **Merged PRs**: 2641 · **Open PRs**: 3 · **Closed issues**: 1771 · **Open issues**: 49 · **Commits**: 6096
+- **Releases**: 266 · **Merged PRs**: 2642 · **Open PRs**: 2 · **Closed issues**: 1771 · **Open issues**: 49 · **Commits**: 6101
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 30 | 1 | 7 | 4 | 82 |
-| last60d | 2026-10-28 | 4 | 57 | 1 | 16 | 7 | 140 |
-| 90d | 2026-09-28 | 8 | 90 | 1 | 21 | 9 | 214 |
-| last180d | 2026-06-30 | 13 | 151 | 3 | 45 | 10 | 360 |
-| 360d | 2026-01-01 | 24 | 244 | 3 | 119 | 22 | 559 |
-| last720d | 2025-01-06 | 50 | 514 | 3 | 322 | 30 | 1137 |
+| 30d | 2026-11-28 | 1 | 28 | 0 | 7 | 4 | 59 |
+| last60d | 2026-10-29 | 4 | 58 | 0 | 16 | 7 | 135 |
+| 90d | 2026-09-29 | 7 | 91 | 0 | 21 | 9 | 214 |
+| last180d | 2026-07-01 | 13 | 152 | 2 | 44 | 10 | 350 |
+| 360d | 2026-01-02 | 24 | 245 | 2 | 119 | 22 | 551 |
+| last720d | 2025-01-07 | 50 | 513 | 2 | 322 | 30 | 1142 |
 
 ## Release assets
 
@@ -180,6 +180,22 @@ Lowest-scoring checks:
 | [chezmoi_2.75.0_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip.sbom.json) | 273.7 KiB | `native/win/x64` |
 | [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_cosign.pub) | 178 B | `other` |
 
+## Distribution status
+
+Reported by **170** distros on [repology.org](https://repology.org/project/chezmoi). **33** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.75.0` | ✅ latest |
+| Debian 14 | `2.74.1` | ⚠️ outdated |
+| Arch | `2.75.0` | ✅ latest |
+| Homebrew | `2.75.0` | ✅ latest |
+| Fedora rawhide | `2.75.0` | ✅ latest |
+| Nix unstable | `2.74.2` | ⚠️ outdated |
+| Void | `2.75.0` | ✅ latest |
+| Alpine edge | `2.75.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chezmoi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -189,4 +205,4 @@ Install metadata for chezmoi lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:10:13Z._

@@ -14,11 +14,11 @@ x install chezmoi
 
 ## 代码洞察
 
-合计: **46,670** 行代码（覆盖前 5 种语言、共 **334** 个文件）。
+合计: **46,803** 行代码（覆盖前 5 种语言、共 **334** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 42,059 | 2,412 | 4,230 | 301 |
+| Go | 42,192 | 2,424 | 4,244 | 301 |
 | Yaml | 2,044 | 0 | 8 | 6 |
 | Sh | 818 | 52 | 122 | 10 |
 | PowerShell | 372 | 89 | 85 | 2 |
@@ -43,27 +43,27 @@ x install chezmoi
 ## 发布
 
 - **最新版本**: `v2.75.0` (2026-12-09)
-- **最近提交**: 2026-12-25
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 110 个
 
 ## 流行度
 
-- **Star**: 22,697 · **Fork**: 710 · **开放 issue**: 1,820 · **贡献者**: 242
+- **Star**: 22,703 · **Fork**: 710 · **开放 issue**: 1,820 · **贡献者**: 242
 
 ## 累计统计
 
-- **发布数**: 266 · **已合并 PR**: 2641 · **开放 PR**: 3 · **已关闭 issue**: 1771 · **开放 issue**: 49 · **提交数**: 6096
+- **发布数**: 266 · **已合并 PR**: 2642 · **开放 PR**: 2 · **已关闭 issue**: 1771 · **开放 issue**: 49 · **提交数**: 6101
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 30 | 1 | 7 | 4 | 82 |
-| last60d | 2026-10-28 | 4 | 57 | 1 | 16 | 7 | 140 |
-| 90d | 2026-09-28 | 8 | 90 | 1 | 21 | 9 | 214 |
-| last180d | 2026-06-30 | 13 | 151 | 3 | 45 | 10 | 360 |
-| 360d | 2026-01-01 | 24 | 244 | 3 | 119 | 22 | 559 |
-| last720d | 2025-01-06 | 50 | 514 | 3 | 322 | 30 | 1137 |
+| 30d | 2026-11-28 | 1 | 28 | 0 | 7 | 4 | 59 |
+| last60d | 2026-10-29 | 4 | 58 | 0 | 16 | 7 | 135 |
+| 90d | 2026-09-29 | 7 | 91 | 0 | 21 | 9 | 214 |
+| last180d | 2026-07-01 | 13 | 152 | 2 | 44 | 10 | 350 |
+| 360d | 2026-01-02 | 24 | 245 | 2 | 119 | 22 | 551 |
+| last720d | 2025-01-07 | 50 | 513 | 2 | 322 | 30 | 1142 |
 
 ## Release 资产
 
@@ -180,6 +180,22 @@ x install chezmoi
 | [chezmoi_2.75.0_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip.sbom.json) | 273.7 KiB | `native/win/x64` |
 | [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_cosign.pub) | 178 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/chezmoi) 上共有 **170** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**78** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.75.0` | ✅ latest |
+| Debian 14 | `2.74.1` | ⚠️ outdated |
+| Arch | `2.75.0` | ✅ latest |
+| Homebrew | `2.75.0` | ✅ latest |
+| Fedora rawhide | `2.75.0` | ✅ latest |
+| Nix unstable | `2.74.2` | ⚠️ outdated |
+| Void | `2.75.0` | ✅ latest |
+| Alpine edge | `2.75.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `chezmoi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -189,4 +205,4 @@ chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:35:54Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:10:13Z._
