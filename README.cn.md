@@ -14,11 +14,11 @@ x install chezmoi
 
 ## 代码洞察
 
-合计: **47,120** 行代码（覆盖前 5 种语言、共 **334** 个文件）。
+合计: **47,285** 行代码（覆盖前 5 种语言、共 **334** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 42,509 | 2,447 | 4,258 | 301 |
+| Go | 42,674 | 2,463 | 4,274 | 301 |
 | Yaml | 2,044 | 0 | 8 | 6 |
 | Sh | 818 | 52 | 122 | 10 |
 | PowerShell | 372 | 89 | 85 | 2 |
@@ -42,159 +42,143 @@ x install chezmoi
 
 ## 发布
 
-- **最新版本**: `v2.75.0` (2026-12-09)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v2.75.1` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 110 个
 
 ## 流行度
 
-- **Star**: 22,716 · **Fork**: 710 · **开放 issue**: 1,820 · **贡献者**: 242
+- **Star**: 22,724 · **Fork**: 710 · **开放 issue**: 1,821 · **贡献者**: 242
 
 ## 累计统计
 
-- **发布数**: 266 · **已合并 PR**: 2643 · **开放 PR**: 3 · **已关闭 issue**: 1771 · **开放 issue**: 49 · **提交数**: 6109
+- **发布数**: 267 · **已合并 PR**: 2647 · **开放 PR**: 2 · **已关闭 issue**: 1772 · **开放 issue**: 49 · **提交数**: 6115
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 26 | 1 | 7 | 4 | 67 |
-| last60d | 2026-10-30 | 4 | 57 | 1 | 14 | 7 | 143 |
-| 90d | 2026-09-30 | 7 | 92 | 1 | 21 | 9 | 222 |
-| last180d | 2026-07-02 | 13 | 152 | 3 | 43 | 10 | 358 |
-| 360d | 2026-01-03 | 24 | 246 | 3 | 119 | 22 | 559 |
-| last720d | 2025-01-08 | 50 | 513 | 3 | 321 | 30 | 1147 |
+| 30d | 2026-11-30 | 2 | 30 | 0 | 7 | 4 | 73 |
+| last60d | 2026-10-31 | 5 | 61 | 0 | 15 | 7 | 149 |
+| 90d | 2026-10-01 | 8 | 96 | 0 | 22 | 9 | 228 |
+| last180d | 2026-07-03 | 14 | 155 | 2 | 43 | 10 | 364 |
+| 360d | 2026-01-04 | 25 | 243 | 2 | 119 | 22 | 565 |
+| last720d | 2025-01-09 | 51 | 516 | 2 | 321 | 30 | 1146 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [chezmoi-2.75.0-aarch64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-aarch64.rpm) | 14.8 MiB | `other` |
-| [chezmoi-2.75.0-armhfp.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-armhfp.rpm) | 15.6 MiB | `other` |
-| [chezmoi-2.75.0-armv5l.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-armv5l.rpm) | 15.7 MiB | `other` |
-| [chezmoi-2.75.0-i686.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-i686.rpm) | 15.7 MiB | `other` |
-| [chezmoi-2.75.0-loong64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-loong64.rpm) | 15.6 MiB | `other` |
-| [chezmoi-2.75.0-mips64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-mips64.rpm) | 14.5 MiB | `other` |
-| [chezmoi-2.75.0-mips64le.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-mips64le.rpm) | 14.3 MiB | `other` |
-| [chezmoi-2.75.0-ppc64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-ppc64.rpm) | 15.0 MiB | `other` |
-| [chezmoi-2.75.0-ppc64le.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-ppc64le.rpm) | 14.9 MiB | `other` |
-| [chezmoi-2.75.0-riscv64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-riscv64.rpm) | 15.5 MiB | `other` |
-| [chezmoi-2.75.0-s390x.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-s390x.rpm) | 15.9 MiB | `other` |
-| [chezmoi-2.75.0-x86_64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0-x86_64.rpm) | 16.5 MiB | `other` |
-| [chezmoi-2.75.0.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0.tar.gz) | 2.4 MiB | `native/unknown` |
-| [chezmoi-darwin-arm64](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-darwin-arm64) | 39.5 MiB | `native/darwin/arm64` |
-| [chezmoi-linux-amd64](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-linux-amd64) | 41.9 MiB | `native/linux/x64` |
-| [chezmoi-linux-amd64-musl](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-linux-amd64-musl) | 42.0 MiB | `native/linux/x64/musl` |
-| [chezmoi-windows-amd64.exe](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-windows-amd64.exe) | 42.7 MiB | `native/win/x64` |
-| [chezmoi_2.75.0_android_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_android_arm64.tar.gz) | 15.2 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_android_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_android_arm64.tar.gz.sbom.json) | 268.8 KiB | `other` |
-| [chezmoi_2.75.0_checksums.txt](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_checksums.txt) | 10.7 KiB | `other` |
-| [chezmoi_2.75.0_checksums.txt.sigstore.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_checksums.txt.sigstore.json) | 3.7 KiB | `other` |
-| [chezmoi_2.75.0_darwin_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_amd64.tar.gz) | 16.3 MiB | `native/darwin/x64` |
-| [chezmoi_2.75.0_darwin_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_amd64.tar.gz.sbom.json) | 267.2 KiB | `native/darwin/x64` |
-| [chezmoi_2.75.0_darwin_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz) | 15.0 MiB | `native/darwin/arm64` |
-| [chezmoi_2.75.0_darwin_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz.sbom.json) | 267.2 KiB | `native/darwin/arm64` |
-| [chezmoi_2.75.0_freebsd_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_amd64.tar.gz) | 15.8 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_freebsd_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_amd64.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_freebsd_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_arm64.tar.gz) | 14.3 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_freebsd_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_arm64.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_freebsd_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_armv5.tar.gz) | 15.1 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_freebsd_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_armv5.tar.gz.sbom.json) | 265.9 KiB | `other` |
-| [chezmoi_2.75.0_freebsd_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_armv6.tar.gz) | 15.1 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_freebsd_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_armv6.tar.gz.sbom.json) | 265.9 KiB | `other` |
-| [chezmoi_2.75.0_freebsd_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_i386.tar.gz) | 15.1 MiB | `native/linux/x86` |
-| [chezmoi_2.75.0_freebsd_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_freebsd_i386.tar.gz.sbom.json) | 265.8 KiB | `other` |
-| [chezmoi_2.75.0_linux-glibc_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-glibc_amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux-glibc_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-glibc_amd64.tar.gz.sbom.json) | 269.5 KiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux-musl_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-musl_amd64.tar.gz) | 16.1 MiB | `native/linux/x64/musl` |
-| [chezmoi_2.75.0_linux-musl_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-musl_amd64.tar.gz.sbom.json) | 269.3 KiB | `native/linux/x64/musl` |
-| [chezmoi_2.75.0_linux_386.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_386.apk) | 15.8 MiB | `other` |
-| [chezmoi_2.75.0_linux_386.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_386.pkg.tar.zst) | 15.0 MiB | `other` |
-| [chezmoi_2.75.0_linux_amd64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.apk) | 16.7 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux_amd64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.deb) | 16.0 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux_amd64.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.pkg.tar.zst) | 15.9 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_amd64.tar.gz.sbom.json) | 268.5 KiB | `native/linux/x64` |
-| [chezmoi_2.75.0_linux_arm64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.apk) | 14.9 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_linux_arm64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.deb) | 14.4 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_linux_arm64.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.pkg.tar.zst) | 14.2 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_linux_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.tar.gz) | 14.4 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_linux_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.tar.gz.sbom.json) | 268.5 KiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_linux_armel.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armel.deb) | 15.3 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armhf.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armhf.deb) | 15.2 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv5.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv5.apk) | 15.8 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv5.tar.gz) | 15.3 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv5.tar.gz.sbom.json) | 267.0 KiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv6.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv6.apk) | 15.8 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv6.tar.gz) | 15.2 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_armv6.tar.gz.sbom.json) | 267.0 KiB | `native/linux/arm` |
-| [chezmoi_2.75.0_linux_i386.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_i386.deb) | 15.3 MiB | `native/linux/x86` |
-| [chezmoi_2.75.0_linux_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_i386.tar.gz) | 15.3 MiB | `native/linux/x86` |
-| [chezmoi_2.75.0_linux_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_i386.tar.gz.sbom.json) | 266.8 KiB | `native/linux/x86` |
-| [chezmoi_2.75.0_linux_loong64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_loong64.apk) | 15.7 MiB | `other` |
-| [chezmoi_2.75.0_linux_loong64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_loong64.deb) | 15.2 MiB | `other` |
-| [chezmoi_2.75.0_linux_loong64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_loong64.tar.gz) | 15.2 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_loong64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_loong64.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_linux_mips64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64.deb) | 13.9 MiB | `other` |
-| [chezmoi_2.75.0_linux_mips64le.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64le.deb) | 13.9 MiB | `other` |
-| [chezmoi_2.75.0_linux_mips64le_hardfloat.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64le_hardfloat.apk) | 14.5 MiB | `other` |
-| [chezmoi_2.75.0_linux_mips64le_hardfloat.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64le_hardfloat.tar.gz) | 13.9 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_mips64le_hardfloat.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64le_hardfloat.tar.gz.sbom.json) | 269.3 KiB | `other` |
-| [chezmoi_2.75.0_linux_mips64_hardfloat.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64_hardfloat.apk) | 14.7 MiB | `other` |
-| [chezmoi_2.75.0_linux_mips64_hardfloat.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64_hardfloat.tar.gz) | 13.9 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_mips64_hardfloat.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_mips64_hardfloat.tar.gz.sbom.json) | 268.9 KiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64.apk) | 15.2 MiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64.deb) | 14.5 MiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64.tar.gz) | 14.5 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_ppc64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64.tar.gz.sbom.json) | 267.0 KiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64le.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64le.apk) | 15.0 MiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64le.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64le.deb) | 14.5 MiB | `other` |
-| [chezmoi_2.75.0_linux_ppc64le.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64le.tar.gz) | 14.5 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_ppc64le.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_ppc64le.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_linux_riscv64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_riscv64.apk) | 15.6 MiB | `native/linux/riscv64` |
-| [chezmoi_2.75.0_linux_riscv64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_riscv64.deb) | 15.1 MiB | `native/linux/riscv64` |
-| [chezmoi_2.75.0_linux_riscv64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_riscv64.tar.gz) | 15.1 MiB | `native/linux/riscv64` |
-| [chezmoi_2.75.0_linux_riscv64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_riscv64.tar.gz.sbom.json) | 267.4 KiB | `native/linux/riscv64` |
-| [chezmoi_2.75.0_linux_s390x.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_s390x.apk) | 16.1 MiB | `other` |
-| [chezmoi_2.75.0_linux_s390x.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_s390x.deb) | 15.4 MiB | `runtime/deb/s390x` |
-| [chezmoi_2.75.0_linux_s390x.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_s390x.tar.gz) | 15.4 MiB | `native/unknown` |
-| [chezmoi_2.75.0_linux_s390x.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_s390x.tar.gz.sbom.json) | 267.0 KiB | `other` |
-| [chezmoi_2.75.0_openbsd_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
-| [chezmoi_2.75.0_openbsd_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_amd64.tar.gz.sbom.json) | 268.8 KiB | `other` |
-| [chezmoi_2.75.0_openbsd_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_arm64.tar.gz) | 14.4 MiB | `native/linux/arm64` |
-| [chezmoi_2.75.0_openbsd_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_arm64.tar.gz.sbom.json) | 268.8 KiB | `other` |
-| [chezmoi_2.75.0_openbsd_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_armv5.tar.gz) | 15.2 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_openbsd_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_armv5.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_openbsd_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_armv6.tar.gz) | 15.2 MiB | `native/linux/arm` |
-| [chezmoi_2.75.0_openbsd_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_armv6.tar.gz.sbom.json) | 267.4 KiB | `other` |
-| [chezmoi_2.75.0_openbsd_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_i386.tar.gz) | 15.2 MiB | `native/linux/x86` |
-| [chezmoi_2.75.0_openbsd_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_openbsd_i386.tar.gz.sbom.json) | 267.2 KiB | `other` |
-| [chezmoi_2.75.0_windows_386.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_386.msix) | 16.6 MiB | `native/win/x64` |
-| [chezmoi_2.75.0_windows_amd64.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_amd64.msix) | 17.1 MiB | `native/win/x64` |
-| [chezmoi_2.75.0_windows_amd64.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_amd64.zip) | 16.3 MiB | `native/win/x64` |
-| [chezmoi_2.75.0_windows_amd64.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_amd64.zip.sbom.json) | 275.3 KiB | `native/win/x64` |
-| [chezmoi_2.75.0_windows_arm64.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_arm64.msix) | 15.3 MiB | `native/win/arm64` |
-| [chezmoi_2.75.0_windows_arm64.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_arm64.zip) | 14.5 MiB | `native/win/arm64` |
-| [chezmoi_2.75.0_windows_arm64.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_arm64.zip.sbom.json) | 275.3 KiB | `native/win/arm64` |
-| [chezmoi_2.75.0_windows_i386.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip) | 15.8 MiB | `native/win/x64` |
-| [chezmoi_2.75.0_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_windows_i386.zip.sbom.json) | 273.7 KiB | `native/win/x64` |
-| [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_cosign.pub) | 178 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/chezmoi) 上共有 **170** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**78** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.75.0` | ✅ latest |
-| Debian 14 | `2.74.1` | ⚠️ outdated |
-| Arch | `2.75.0` | ✅ latest |
-| Homebrew | `2.75.0` | ✅ latest |
-| Fedora rawhide | `2.75.0` | ✅ latest |
-| Nix unstable | `2.74.2` | ⚠️ outdated |
-| Void | `2.75.0` | ✅ latest |
-| Alpine edge | `2.75.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.74.2` | ⚠️ outdated |
+| [chezmoi-2.75.1-aarch64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-aarch64.rpm) | 14.8 MiB | `other` |
+| [chezmoi-2.75.1-armhfp.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-armhfp.rpm) | 15.5 MiB | `other` |
+| [chezmoi-2.75.1-armv5l.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-armv5l.rpm) | 15.6 MiB | `other` |
+| [chezmoi-2.75.1-i686.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-i686.rpm) | 15.6 MiB | `other` |
+| [chezmoi-2.75.1-loong64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-loong64.rpm) | 15.2 MiB | `other` |
+| [chezmoi-2.75.1-mips64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-mips64.rpm) | 14.1 MiB | `other` |
+| [chezmoi-2.75.1-mips64le.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-mips64le.rpm) | 13.9 MiB | `other` |
+| [chezmoi-2.75.1-ppc64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-ppc64.rpm) | 14.6 MiB | `other` |
+| [chezmoi-2.75.1-ppc64le.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-ppc64le.rpm) | 14.5 MiB | `other` |
+| [chezmoi-2.75.1-riscv64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-riscv64.rpm) | 15.1 MiB | `other` |
+| [chezmoi-2.75.1-s390x.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-s390x.rpm) | 15.5 MiB | `other` |
+| [chezmoi-2.75.1-x86_64.rpm](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-x86_64.rpm) | 16.5 MiB | `other` |
+| [chezmoi-2.75.1.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1.tar.gz) | 2.4 MiB | `native/unknown` |
+| [chezmoi-darwin-arm64](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-darwin-arm64) | 38.9 MiB | `native/darwin/arm64` |
+| [chezmoi-linux-amd64](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-linux-amd64) | 42.1 MiB | `native/linux/x64` |
+| [chezmoi-linux-amd64-musl](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-linux-amd64-musl) | 42.2 MiB | `native/linux/x64/musl` |
+| [chezmoi-windows-amd64.exe](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-windows-amd64.exe) | 42.8 MiB | `native/win/x64` |
+| [chezmoi_2.75.1_android_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_android_arm64.tar.gz) | 15.4 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_android_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_android_arm64.tar.gz.sbom.json) | 242.3 KiB | `other` |
+| [chezmoi_2.75.1_checksums.txt](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_checksums.txt) | 10.7 KiB | `other` |
+| [chezmoi_2.75.1_checksums.txt.sigstore.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_checksums.txt.sigstore.json) | 3.7 KiB | `other` |
+| [chezmoi_2.75.1_darwin_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz) | 15.8 MiB | `native/darwin/x64` |
+| [chezmoi_2.75.1_darwin_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz.sbom.json) | 232.9 KiB | `native/darwin/x64` |
+| [chezmoi_2.75.1_darwin_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz) | 14.6 MiB | `native/darwin/arm64` |
+| [chezmoi_2.75.1_darwin_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz.sbom.json) | 232.9 KiB | `native/darwin/arm64` |
+| [chezmoi_2.75.1_freebsd_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_amd64.tar.gz) | 15.8 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_freebsd_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_amd64.tar.gz.sbom.json) | 240.9 KiB | `other` |
+| [chezmoi_2.75.1_freebsd_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_arm64.tar.gz) | 14.3 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_freebsd_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_arm64.tar.gz.sbom.json) | 240.9 KiB | `other` |
+| [chezmoi_2.75.1_freebsd_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv5.tar.gz) | 15.0 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_freebsd_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv5.tar.gz.sbom.json) | 240.9 KiB | `other` |
+| [chezmoi_2.75.1_freebsd_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv6.tar.gz) | 15.0 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_freebsd_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv6.tar.gz.sbom.json) | 240.9 KiB | `other` |
+| [chezmoi_2.75.1_freebsd_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_i386.tar.gz) | 15.0 MiB | `native/linux/x86` |
+| [chezmoi_2.75.1_freebsd_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_i386.tar.gz.sbom.json) | 240.7 KiB | `other` |
+| [chezmoi_2.75.1_linux-glibc_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-glibc_amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux-glibc_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-glibc_amd64.tar.gz.sbom.json) | 242.9 KiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux-musl_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-musl_amd64.tar.gz) | 16.1 MiB | `native/linux/x64/musl` |
+| [chezmoi_2.75.1_linux-musl_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-musl_amd64.tar.gz.sbom.json) | 242.8 KiB | `native/linux/x64/musl` |
+| [chezmoi_2.75.1_linux_386.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_386.apk) | 15.7 MiB | `other` |
+| [chezmoi_2.75.1_linux_386.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_386.pkg.tar.zst) | 14.8 MiB | `other` |
+| [chezmoi_2.75.1_linux_amd64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.apk) | 16.7 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux_amd64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.deb) | 16.0 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux_amd64.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.pkg.tar.zst) | 15.8 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.tar.gz) | 16.0 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.tar.gz.sbom.json) | 242.0 KiB | `native/linux/x64` |
+| [chezmoi_2.75.1_linux_arm64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.apk) | 15.0 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_linux_arm64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.deb) | 14.5 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_linux_arm64.pkg.tar.zst](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.pkg.tar.zst) | 14.2 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_linux_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.tar.gz) | 14.5 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_linux_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.tar.gz.sbom.json) | 242.0 KiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_linux_armel.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armel.deb) | 15.2 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armhf.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armhf.deb) | 15.2 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv5.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.apk) | 15.7 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.tar.gz) | 15.2 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.tar.gz.sbom.json) | 242.0 KiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv6.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.apk) | 15.7 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.tar.gz) | 15.2 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.tar.gz.sbom.json) | 242.0 KiB | `native/linux/arm` |
+| [chezmoi_2.75.1_linux_i386.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.deb) | 15.2 MiB | `native/linux/x86` |
+| [chezmoi_2.75.1_linux_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.tar.gz) | 15.2 MiB | `native/linux/x86` |
+| [chezmoi_2.75.1_linux_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.tar.gz.sbom.json) | 241.8 KiB | `native/linux/x86` |
+| [chezmoi_2.75.1_linux_loong64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.apk) | 15.3 MiB | `other` |
+| [chezmoi_2.75.1_linux_loong64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.deb) | 14.8 MiB | `other` |
+| [chezmoi_2.75.1_linux_loong64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.tar.gz) | 14.8 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_loong64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_linux_mips64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64.deb) | 13.6 MiB | `other` |
+| [chezmoi_2.75.1_linux_mips64le.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le.deb) | 13.5 MiB | `other` |
+| [chezmoi_2.75.1_linux_mips64le_hardfloat.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.apk) | 14.1 MiB | `other` |
+| [chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz) | 13.5 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz.sbom.json) | 236.2 KiB | `other` |
+| [chezmoi_2.75.1_linux_mips64_hardfloat.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.apk) | 14.3 MiB | `other` |
+| [chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz) | 13.6 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz.sbom.json) | 235.9 KiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.apk) | 14.8 MiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.deb) | 14.1 MiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.tar.gz) | 14.2 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_ppc64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.tar.gz.sbom.json) | 234.2 KiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64le.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.apk) | 14.6 MiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64le.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.deb) | 14.1 MiB | `other` |
+| [chezmoi_2.75.1_linux_ppc64le.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.tar.gz) | 14.1 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_ppc64le.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_linux_riscv64.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.apk) | 15.2 MiB | `native/linux/riscv64` |
+| [chezmoi_2.75.1_linux_riscv64.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.deb) | 14.7 MiB | `native/linux/riscv64` |
+| [chezmoi_2.75.1_linux_riscv64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.tar.gz) | 14.7 MiB | `native/linux/riscv64` |
+| [chezmoi_2.75.1_linux_riscv64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.tar.gz.sbom.json) | 234.5 KiB | `native/linux/riscv64` |
+| [chezmoi_2.75.1_linux_s390x.apk](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.apk) | 15.7 MiB | `other` |
+| [chezmoi_2.75.1_linux_s390x.deb](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.deb) | 15.0 MiB | `runtime/deb/s390x` |
+| [chezmoi_2.75.1_linux_s390x.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.tar.gz) | 15.0 MiB | `native/unknown` |
+| [chezmoi_2.75.1_linux_s390x.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.tar.gz.sbom.json) | 234.2 KiB | `other` |
+| [chezmoi_2.75.1_openbsd_amd64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_amd64.tar.gz) | 15.5 MiB | `native/linux/x64` |
+| [chezmoi_2.75.1_openbsd_amd64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_amd64.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_openbsd_arm64.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_arm64.tar.gz) | 14.0 MiB | `native/linux/arm64` |
+| [chezmoi_2.75.1_openbsd_arm64.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_arm64.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_openbsd_armv5.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv5.tar.gz) | 14.7 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_openbsd_armv5.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv5.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_openbsd_armv6.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv6.tar.gz) | 14.7 MiB | `native/linux/arm` |
+| [chezmoi_2.75.1_openbsd_armv6.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv6.tar.gz.sbom.json) | 234.5 KiB | `other` |
+| [chezmoi_2.75.1_openbsd_i386.tar.gz](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_i386.tar.gz) | 14.7 MiB | `native/linux/x86` |
+| [chezmoi_2.75.1_openbsd_i386.tar.gz.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_i386.tar.gz.sbom.json) | 234.4 KiB | `other` |
+| [chezmoi_2.75.1_windows_386.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_386.msix) | 16.5 MiB | `native/win/x64` |
+| [chezmoi_2.75.1_windows_amd64.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.msix) | 17.0 MiB | `native/win/x64` |
+| [chezmoi_2.75.1_windows_amd64.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip) | 16.2 MiB | `native/win/x64` |
+| [chezmoi_2.75.1_windows_amd64.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip.sbom.json) | 247.1 KiB | `native/win/x64` |
+| [chezmoi_2.75.1_windows_arm64.msix](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.msix) | 15.2 MiB | `native/win/arm64` |
+| [chezmoi_2.75.1_windows_arm64.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.zip) | 14.5 MiB | `native/win/arm64` |
+| [chezmoi_2.75.1_windows_arm64.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.zip.sbom.json) | 247.1 KiB | `native/win/arm64` |
+| [chezmoi_2.75.1_windows_i386.zip](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_i386.zip) | 15.7 MiB | `native/win/x64` |
+| [chezmoi_2.75.1_windows_i386.zip.sbom.json](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_i386.zip.sbom.json) | 247.0 KiB | `native/win/x64` |
+| [chezmoi_cosign.pub](https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_cosign.pub) | 178 B | `other` |
 
 ## 改进这些数据
 
@@ -205,4 +189,4 @@ chezmoi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:13:54Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:09:20Z._
