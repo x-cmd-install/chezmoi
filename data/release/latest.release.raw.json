@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15550369,
       "digest": "sha256:a7e4897a699d96080c6f9b37e6ef7e3e92b6978ca76320d78895459b96f3318e",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-29T22:17:40Z",
       "updated_at": "2026-12-29T22:17:42Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16288007,
       "digest": "sha256:dc1539281f443c212c310340457991e001db99ad466cfa7a0653242f6f69948d",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:17:34Z",
       "updated_at": "2026-12-29T22:17:40Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-armhfp.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16328364,
       "digest": "sha256:e51be7cf3084ae6230d74689da0e79f45bcfabc5fbe82d765765423020830d1a",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:42Z",
       "updated_at": "2026-12-29T22:17:43Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-armv5l.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16367776,
       "digest": "sha256:e35588418b379a65333a1023b8f41a392ba3a2f8f7dde0ad19e6c4caba458762",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-29T22:17:42Z",
       "updated_at": "2026-12-29T22:17:44Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-i686.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 15938326,
       "digest": "sha256:19e2a857031e27741463a836abaa06fd61ffd2c839d17a686b0e1d5b3ef1e9ba",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:17:24Z",
       "updated_at": "2026-12-29T22:17:41Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-loong64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 14822555,
       "digest": "sha256:e865c77dbe97ff77d9f21e216fa47e6e0630627384423914429128656ea1258b",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:17:45Z",
       "updated_at": "2026-12-29T22:17:46Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-mips64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14550049,
       "digest": "sha256:003e520f984b5f2f0118e3e4737886711da58f45c2a2ebce71fc538983957dfc",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:17:44Z",
       "updated_at": "2026-12-29T22:17:58Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-mips64le.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 15357941,
       "digest": "sha256:614cff2209db45bcf0ef5149c44df55d019a72c00bda68b2e2c357e301f4c0c0",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:17:47Z",
       "updated_at": "2026-12-29T22:17:48Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-ppc64.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15200962,
       "digest": "sha256:90e766b74d7b3c60a18a9abf64d8b4d0153b180d3d2bdd0d4ad292fedfe660d1",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:17:48Z",
       "updated_at": "2026-12-29T22:17:49Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-ppc64le.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 15821183,
       "digest": "sha256:e50be2b4e5f5b8bbdeeecd94d2b130b30728866eaa3b15d8576ab93882d37101",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:45Z",
       "updated_at": "2026-12-29T22:17:47Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-riscv64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 16292651,
       "digest": "sha256:0fcc1e6cda8bdc2b1cab9d52e4c3782b1124f54f355ef2485b8de33cba8c789d",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:17:48Z",
       "updated_at": "2026-12-29T22:17:50Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-s390x.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 17274874,
       "digest": "sha256:84ef7df4c7f64ef32302e2dd3cba216a402910b11d8cd5e6854da9d170785aac",
-      "download_count": 26,
+      "download_count": 64,
       "created_at": "2026-12-29T22:17:32Z",
       "updated_at": "2026-12-29T22:17:44Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1-x86_64.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2539331,
       "digest": "sha256:9a7143f0ee47c2d2b5456e0d27de4a8d2d58a66dae6f06732667c3873b5cfb6a",
-      "download_count": 34,
+      "download_count": 77,
       "created_at": "2026-12-29T22:16:45Z",
       "updated_at": "2026-12-29T22:16:46Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-2.75.1.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 40841938,
       "digest": "sha256:92f800d53ab5e8fa55c390bbe8d18a2dd98e334704e9764a9a46fb9e6fdc5f2d",
-      "download_count": 15,
+      "download_count": 43,
       "created_at": "2026-12-29T22:18:32Z",
       "updated_at": "2026-12-29T22:18:35Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-darwin-arm64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 44174536,
       "digest": "sha256:42140bcbdb64e11a6e5e85e0a63714f9841f1c8c7bdae8e43a777402e20c6679",
-      "download_count": 42,
+      "download_count": 221,
       "created_at": "2026-12-29T22:18:32Z",
       "updated_at": "2026-12-29T22:18:35Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-linux-amd64"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 44251376,
       "digest": "sha256:1566238b8c5e7309f701f960ce86347b43562150fe3710c86ff369c083129622",
-      "download_count": 13,
+      "download_count": 24,
       "created_at": "2026-12-29T22:18:32Z",
       "updated_at": "2026-12-29T22:18:39Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-linux-amd64-musl"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 44832256,
       "digest": "sha256:1a974ffdd18fc7d97874b406d9fecd209896b08f304ee57d6d451866e2f8b8e3",
-      "download_count": 8,
+      "download_count": 43,
       "created_at": "2026-12-29T22:18:33Z",
       "updated_at": "2026-12-29T22:18:36Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi-windows-amd64.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 16149979,
       "digest": "sha256:bffb8ee2fccf80b4f74c4f8ed75cbff5a6cd2b772c36e731fe1004d531bdf305",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:33Z",
       "updated_at": "2026-12-29T22:16:43Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_android_arm64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 248121,
       "digest": "sha256:2f51fb9cc7fe5fffd71ec329da720b1bf7e17e42b2c2181a479546dbae430b08",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:29Z",
       "updated_at": "2026-12-29T22:18:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_android_arm64.tar.gz.sbom.json"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 10942,
       "digest": "sha256:b8c0d5dc0a4f30d8f966d8379d989e4deacff807d061891fbd0152ecfbee17b9",
-      "download_count": 1640,
+      "download_count": 6872,
       "created_at": "2026-12-29T22:18:31Z",
       "updated_at": "2026-12-29T22:18:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_checksums.txt"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 3756,
       "digest": "sha256:775aaac8eb66ec3afb17a96591555796072670a2c168f7c473d687c2c36c153d",
-      "download_count": 158,
+      "download_count": 1254,
       "created_at": "2026-12-29T22:18:32Z",
       "updated_at": "2026-12-29T22:18:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_checksums.txt.sigstore.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 16601425,
       "digest": "sha256:20a1ae3a11dc49f02c286eec2485fc3ceb0a14811bf1c27ec776dd5477c712fd",
-      "download_count": 26,
+      "download_count": 85,
       "created_at": "2026-12-29T22:16:15Z",
       "updated_at": "2026-12-29T22:16:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 238513,
       "digest": "sha256:822b5be52364e721ca292404667ba32a30de4673bac5c2c56c1f01fec33fb7a0",
-      "download_count": 12,
+      "download_count": 33,
       "created_at": "2026-12-29T22:18:27Z",
       "updated_at": "2026-12-29T22:18:28Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz.sbom.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 15354059,
       "digest": "sha256:11f3ba2fadba9165a75e864e6410d503df5416a1a499fd18223e7c6d19613b0e",
-      "download_count": 95,
+      "download_count": 634,
       "created_at": "2026-12-29T22:16:34Z",
       "updated_at": "2026-12-29T22:16:43Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 238513,
       "digest": "sha256:438c81215d759f1514884ffe5cf13343f411327d4ec3826f33588b6f0e54ebb9",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:29Z",
       "updated_at": "2026-12-29T22:18:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz.sbom.json"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 16576467,
       "digest": "sha256:b362ddacb11b1401d3d6fb5d5b334cbe5b611d42cf0622d4c413f86bcf80438d",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:43Z",
       "updated_at": "2026-12-29T22:16:45Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_amd64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 246656,
       "digest": "sha256:419d3dac5785d385b2e86d4175c59fc5ca12e847084fc8c55e729dcb6ee40ee6",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:30Z",
       "updated_at": "2026-12-29T22:18:31Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_amd64.tar.gz.sbom.json"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 15012090,
       "digest": "sha256:4580689f6e18eee9abe41a85c3955c50ae75d9ec36f036872eacbd3d480ff302",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:17Z",
       "updated_at": "2026-12-29T22:16:18Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_arm64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 246656,
       "digest": "sha256:3cb7c384063a79f09fa7aa228b5c34fac36c98ddb67c0f39c8a515f81ffc2afa",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:27Z",
       "updated_at": "2026-12-29T22:18:28Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_arm64.tar.gz.sbom.json"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 15765634,
       "digest": "sha256:aa73d52ccdf685edf727885062ff52572c04baf6b91870a4245e7e57f820f721",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:43Z",
       "updated_at": "2026-12-29T22:16:44Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv5.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 246656,
       "digest": "sha256:3fcf7f13eea834dabf6726d0c2d80f2970fc32eeddbd4526bf9d8677ebb3d2f9",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:30Z",
       "updated_at": "2026-12-29T22:18:31Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv5.tar.gz.sbom.json"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 15724201,
       "digest": "sha256:6864307113f0fb5f26050f43fad7a8b869645a43b30b8931f0766fe4e3f4f410",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:14Z",
       "updated_at": "2026-12-29T22:16:15Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv6.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 246656,
       "digest": "sha256:f2dd4224b6a571a967c87e852160fc2b90cef77367365f563c38531c8712e384",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:27Z",
       "updated_at": "2026-12-29T22:18:28Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_armv6.tar.gz.sbom.json"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 15750804,
       "digest": "sha256:1f5246c5c6f743db5a625951134f553a881755e50a7f02314e59def3b5402101",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:41Z",
       "updated_at": "2026-12-29T22:16:43Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_i386.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 246497,
       "digest": "sha256:5c77650623d2fe327ced9cb332df60cf6e182ecae7b9666e96294da11605484a",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:29Z",
       "updated_at": "2026-12-29T22:18:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_freebsd_i386.tar.gz.sbom.json"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 16803730,
       "digest": "sha256:f7bd1fc238c8d5d21f7f1e9de4b9c81408f45f4b7856e001fa5185b19cf5ef26",
-      "download_count": 1362,
+      "download_count": 5221,
       "created_at": "2026-12-29T22:16:44Z",
       "updated_at": "2026-12-29T22:16:52Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-glibc_amd64.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 248761,
       "digest": "sha256:e1c7a138ad9963f1b8e2b369a61b33116bb09c8aee83e04c9c6a2aa39e0b38b9",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:31Z",
       "updated_at": "2026-12-29T22:18:31Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-glibc_amd64.tar.gz.sbom.json"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 16853362,
       "digest": "sha256:ff2771105a8ff55583e8f0def785c4458d74137960bd518a4197610aae9c8ba4",
-      "download_count": 143,
+      "download_count": 310,
       "created_at": "2026-12-29T22:16:45Z",
       "updated_at": "2026-12-29T22:16:46Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-musl_amd64.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 248601,
       "digest": "sha256:4758136bb6f1d72341c68e65b45f2cb909ae195b0936e389a69b8692daf5bdc4",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:31Z",
       "updated_at": "2026-12-29T22:18:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux-musl_amd64.tar.gz.sbom.json"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 16505196,
       "digest": "sha256:7395ce642e3a2649b641dd3a6b40d551c5e6f25306bb7f67d8db92fdb50e58e0",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:51Z",
       "updated_at": "2026-12-29T22:17:52Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_386.apk"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 15558416,
       "digest": "sha256:bf10b718194bbafd584565c22da9ff29930051b8b3ad3f08a6365af3625dd6f9",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:46Z",
       "updated_at": "2026-12-29T22:16:47Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_386.pkg.tar.zst"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 17468144,
       "digest": "sha256:a630041adc97d9c5b84aba73c500416336a5449592fb70be390b02a7e25b3cbe",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-29T22:18:03Z",
       "updated_at": "2026-12-29T22:18:20Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.apk"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 16803408,
       "digest": "sha256:bf59b9cad8ceb143d675a8896169742906d0a4fd097fc6d20a89c52044035c64",
-      "download_count": 39,
+      "download_count": 113,
       "created_at": "2026-12-29T22:16:51Z",
       "updated_at": "2026-12-29T22:16:52Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.deb"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 16583701,
       "digest": "sha256:9356f378933f529d0fb8a02a4e0d0d629661374e94a79c0a01bc88df16f4f288",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-29T22:16:47Z",
       "updated_at": "2026-12-29T22:16:48Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.pkg.tar.zst"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 16803730,
       "digest": "sha256:f7bd1fc238c8d5d21f7f1e9de4b9c81408f45f4b7856e001fa5185b19cf5ef26",
-      "download_count": 126,
+      "download_count": 495,
       "created_at": "2026-12-29T22:16:30Z",
       "updated_at": "2026-12-29T22:16:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 247801,
       "digest": "sha256:339e705c5c2a809a3bbee48830de092c92d2f1b2e308110e2fe389671aabdef3",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:29Z",
       "updated_at": "2026-12-29T22:18:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_amd64.tar.gz.sbom.json"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 15688237,
       "digest": "sha256:8d139b3a83309a75427365ca0a74e399b4d07c83ecb987a4d2f81bb623c24a48",
-      "download_count": 5,
+      "download_count": 10,
       "created_at": "2026-12-29T22:17:56Z",
       "updated_at": "2026-12-29T22:18:12Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.apk"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 15167406,
       "digest": "sha256:d89ae34ef47f1f12bbc1bee8abf4b4409d380df6c75ea3e627a95554366e7300",
-      "download_count": 17,
+      "download_count": 38,
       "created_at": "2026-12-29T22:16:49Z",
       "updated_at": "2026-12-29T22:16:50Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.deb"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 14909813,
       "digest": "sha256:f19454ec8b63ff2be404a3b946502e5c5b29315b2d96242f042fc3d461a6476b",
-      "download_count": 14,
+      "download_count": 37,
       "created_at": "2026-12-29T22:16:45Z",
       "updated_at": "2026-12-29T22:16:47Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.pkg.tar.zst"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 15171598,
       "digest": "sha256:12364d570ae31725b9591baa7c8381ca099e98c2f40a28d519f394795cd9843a",
-      "download_count": 129,
+      "download_count": 671,
       "created_at": "2026-12-29T22:15:57Z",
       "updated_at": "2026-12-29T22:15:58Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 247801,
       "digest": "sha256:3ae4a303dd0a5aa96e3171c8e13945a6658276c6c71b1998d92d3f6db1c32586",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:22Z",
       "updated_at": "2026-12-29T22:18:23Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_arm64.tar.gz.sbom.json"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 15926860,
       "digest": "sha256:a62141183c84de207a0cc08deed8337b482c4edefc668ae84faf0a3f3d85d619",
-      "download_count": 7,
+      "download_count": 15,
       "created_at": "2026-12-29T22:16:48Z",
       "updated_at": "2026-12-29T22:17:05Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armel.deb"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 15889300,
       "digest": "sha256:80492736973b679324ede318029549288ca679881934a0c885851069bb599856",
-      "download_count": 7,
+      "download_count": 15,
       "created_at": "2026-12-29T22:16:48Z",
       "updated_at": "2026-12-29T22:17:10Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armhf.deb"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 16492755,
       "digest": "sha256:c71f5f0e45dfb3ff802fe16080b725c01964bf649bc332ea5e0ce2bc09444c1d",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:17:50Z",
       "updated_at": "2026-12-29T22:18:02Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.apk"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 15927108,
       "digest": "sha256:82c523f0e5a6553d1acbd93ff99d3fae4c27219d60014537a8ffa5d3914b4dc2",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-29T22:15:58Z",
       "updated_at": "2026-12-29T22:16:00Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 247801,
       "digest": "sha256:0266d067c0fcd646787cdf8039596247711c223c7c9bec170d93714b9190c74d",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:24Z",
       "updated_at": "2026-12-29T22:18:25Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv5.tar.gz.sbom.json"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 16437080,
       "digest": "sha256:559686bfe6bdd2f0deab3aed0a0899478ce8b66778441fac47d7dbee116d8d32",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:17:53Z",
       "updated_at": "2026-12-29T22:17:54Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.apk"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 15887855,
       "digest": "sha256:9e1ccbadb951ec562648348ce60b6333e3cf0f91735011708dfd3ea23e2da8a1",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-29T22:15:57Z",
       "updated_at": "2026-12-29T22:15:58Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 247801,
       "digest": "sha256:abc84e463d65423e998c1631eda87bd4aae6406fb41c95d882b8040d6b2e3f36",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:20Z",
       "updated_at": "2026-12-29T22:18:21Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_armv6.tar.gz.sbom.json"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 15929340,
       "digest": "sha256:99f4b3e5dd403ce75072a83cf6304e50eb293526a1d0cfa4eaa579afd1068fd9",
-      "download_count": 10,
+      "download_count": 19,
       "created_at": "2026-12-29T22:16:52Z",
       "updated_at": "2026-12-29T22:17:08Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.deb"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 15933147,
       "digest": "sha256:1ef78793e0591ddf7f43b5accbe81303e5a22dbee863121d20f5a775fc139518",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-29T22:16:07Z",
       "updated_at": "2026-12-29T22:16:13Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.tar.gz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 247641,
       "digest": "sha256:759ae91ecf08722f67f6ae51cf65177a58e11ab456efb9d4d7ffb56b087ff5b2",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:25Z",
       "updated_at": "2026-12-29T22:18:26Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_i386.tar.gz.sbom.json"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 16073336,
       "digest": "sha256:7315256cba76899b336d6644217b3bb2e823b537ac1ccd6f50f76305a5b1531a",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:15Z",
       "updated_at": "2026-12-29T22:18:21Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.apk"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 15525816,
       "digest": "sha256:d103aa8634e30cc099bdc526ae0b9a5ccf808106d442fd8522de9f9bb1318f85",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-29T22:17:40Z",
       "updated_at": "2026-12-29T22:18:09Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.deb"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 15522348,
       "digest": "sha256:91af842b3544fc09e3ba1e4bfa75302ccd04c8d9c99a766291f712ce43032e01",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:15:57Z",
       "updated_at": "2026-12-29T22:15:58Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.tar.gz"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:0badde00be147658bea212d1417513bcaeaac31ce6f27092ef33b25e25baed72",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:21Z",
       "updated_at": "2026-12-29T22:18:22Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_loong64.tar.gz.sbom.json"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 14263080,
       "digest": "sha256:b28c1c12568e86af915ab95610c6b36d5fab97d753cf99a6bcafa87f0c880b7a",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-29T22:17:09Z",
       "updated_at": "2026-12-29T22:17:10Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64.deb"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 14170846,
       "digest": "sha256:d82b19866d80a410f202ed51cd0d8a15296c4ece97a3049dab4fa7a8c7602a71",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-29T22:16:52Z",
       "updated_at": "2026-12-29T22:17:12Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le.deb"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 14738025,
       "digest": "sha256:869f7ff82b01aeadbf3b85c8225523589921fc5bacf48ba01f12d47e979a6f90",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:50Z",
       "updated_at": "2026-12-29T22:17:51Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.apk"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 14174652,
       "digest": "sha256:e217b6acc898e7f8d3afa9d028a0055b43ec999d67d5d52bb856c7e0fc89c6bb",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:00Z",
       "updated_at": "2026-12-29T22:16:06Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 241837,
       "digest": "sha256:e37670643ed35bba5fe3ee5e4e0162ff9125e525ea3734dbfe912af4e1e99158",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:24Z",
       "updated_at": "2026-12-29T22:18:25Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64le_hardfloat.tar.gz.sbom.json"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 15042855,
       "digest": "sha256:d7b9c4b0545f5a009df9157b19519b20710f5c197a45693aa310ffed72e79e34",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:54Z",
       "updated_at": "2026-12-29T22:17:56Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.apk"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 14264473,
       "digest": "sha256:35d08d90fb2ce9c5f58c8ef65dc52e6f184592ec1439ae7ef3d85475650b74e2",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:12Z",
       "updated_at": "2026-12-29T22:16:30Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 241527,
       "digest": "sha256:586360872055adf84cb55bca75dcb2f97a2a674234cf3b8a9eba5fba6bf19496",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:26Z",
       "updated_at": "2026-12-29T22:18:27Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_mips64_hardfloat.tar.gz.sbom.json"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 15533274,
       "digest": "sha256:20c162507b8b630c10af2318740d5bad7414c60e1e6de3b4444500189671d93c",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:10Z",
       "updated_at": "2026-12-29T22:18:11Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.apk"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 14831458,
       "digest": "sha256:20180ec940c7132c8807d1835138859828e0c1ca66da9c040a7652dab921c697",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-29T22:17:10Z",
       "updated_at": "2026-12-29T22:17:34Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.deb"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 14839227,
       "digest": "sha256:94f0197f2e6a6a60408ee89fabce0b4b8d3c3e9359b374636af9dd93ddb247b2",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:10Z",
       "updated_at": "2026-12-29T22:16:12Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.tar.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 239822,
       "digest": "sha256:02ab8dda089ec2345f08c9b63e470c2d5ea5180f47021a40132275703b903e09",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:25Z",
       "updated_at": "2026-12-29T22:18:26Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64.tar.gz.sbom.json"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 15360467,
       "digest": "sha256:0c1687b486baa0bbb1f323c499a85322d29e01627ef23eac980676323be05464",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:12Z",
       "updated_at": "2026-12-29T22:18:27Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.apk"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 14812452,
       "digest": "sha256:d7220c1c1dd99af776ab7350ec28ab475280abe56364b47a012ae674f39103da",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-29T22:17:15Z",
       "updated_at": "2026-12-29T22:17:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.deb"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 14812987,
       "digest": "sha256:67cc07ac38aac4daa8379fc304a810d21c9b5c3268c4d74c493afd529b9b0543",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:17Z",
       "updated_at": "2026-12-29T22:16:33Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.tar.gz"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:ab3858c743059146073cf398dd571253cc9785bb2ad60b85fa1d8472aa37b83e",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:27Z",
       "updated_at": "2026-12-29T22:18:28Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_ppc64le.tar.gz.sbom.json"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 15939610,
       "digest": "sha256:9d4ca0efadb35304a5a5cced3ad76222106511c47e8da615c5abfa707ad3f415",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:17:59Z",
       "updated_at": "2026-12-29T22:18:14Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.apk"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 15439620,
       "digest": "sha256:3b1bcbc1f81b3d301e29bf4a85ef84045381a2e79e414c0625c1ccb664b826a8",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-29T22:17:06Z",
       "updated_at": "2026-12-29T22:17:21Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.deb"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 15448717,
       "digest": "sha256:ca5811f46ebd66dc235830de5f3fb9f9e9720aa882cf4085438a0f885a77ac0e",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:21Z",
       "updated_at": "2026-12-29T22:16:22Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.tar.gz"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:6ce3be616a14a17a0ace7dc9826c21f552ea6453e3a7742f6d235aa046ca814c",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:28Z",
       "updated_at": "2026-12-29T22:18:29Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_riscv64.tar.gz.sbom.json"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 16496781,
       "digest": "sha256:e714e49a30c62f52e4018286f9b1736c59a3a2933e2c2977b6b50f3e0c967ccf",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:11Z",
       "updated_at": "2026-12-29T22:18:26Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.apk"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 15718268,
       "digest": "sha256:133e5c531affaf084251e82ff7e5ed73979b4e4877643612d3fbda839e732e65",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-29T22:17:21Z",
       "updated_at": "2026-12-29T22:17:22Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.deb"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 15722871,
       "digest": "sha256:1087cd9394c29b171324ab3b24cba89f8d775093ecbeb82816f62173a3ce3863",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:15:58Z",
       "updated_at": "2026-12-29T22:16:17Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.tar.gz"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 239822,
       "digest": "sha256:9cf1486f4b1dff3dfb12648d4a6c032d857519c5f437470a7604a137b92ba55a",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:23Z",
       "updated_at": "2026-12-29T22:18:24Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_linux_s390x.tar.gz.sbom.json"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 16251205,
       "digest": "sha256:ca48f9f7856b9d5d5da62a95523deb2b216faf22777942fe001b663205748274",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:16:43Z",
       "updated_at": "2026-12-29T22:16:45Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_amd64.tar.gz"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:e90350cf0e26463cb6b4f739f3acb7640e4a31fdda43dbb9498f4c7469e85f68",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:30Z",
       "updated_at": "2026-12-29T22:18:31Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_amd64.tar.gz.sbom.json"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 14687790,
       "digest": "sha256:b41297a7ad5fe1a930f54c0c69e8159b195e578380d5a480475649fc8589e311",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:22Z",
       "updated_at": "2026-12-29T22:16:41Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_arm64.tar.gz"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:b2264d01c1e271b95f8ea8dad807b7c79b53a1a0f6c672b189a3ddf72cacbe1b",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:28Z",
       "updated_at": "2026-12-29T22:18:29Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_arm64.tar.gz.sbom.json"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 15443608,
       "digest": "sha256:0dfc8a2dfdf1f2cb197a23feb179c7710f7308a8e678a25cf658f2635ad6b7c8",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:19Z",
       "updated_at": "2026-12-29T22:16:20Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv5.tar.gz"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:ec9653bd1b2994c7ceeb6d1bc8791174712f67cb7c3031d2919dd2b72368f1a5",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:28Z",
       "updated_at": "2026-12-29T22:18:29Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv5.tar.gz.sbom.json"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 15400247,
       "digest": "sha256:d289aff9d2d3cba7f6894ac7db4ea99f23d87dec7768cd5efdccc37d0175e9d7",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:16:30Z",
       "updated_at": "2026-12-29T22:16:43Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv6.tar.gz"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 240132,
       "digest": "sha256:e9b1692354cf7ee03461bfd8daac17c5114df10b6225b6008df5691332e169a8",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:29Z",
       "updated_at": "2026-12-29T22:18:29Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_armv6.tar.gz.sbom.json"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 15428184,
       "digest": "sha256:84c04ec98599abe842fda913f78da31cefc13ed959117a1098be4efa2bb6311d",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:16:12Z",
       "updated_at": "2026-12-29T22:16:13Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_i386.tar.gz"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 239977,
       "digest": "sha256:bbc66fe67f4f995364e382631d321e44b0be80693624207a087168e55f83f93e",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:26Z",
       "updated_at": "2026-12-29T22:18:27Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_openbsd_i386.tar.gz.sbom.json"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 17277040,
       "digest": "sha256:e664fb4088a07c61b4abb44cf886616cb99466fbf60326d50a63fae7fc57dc14",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-29T22:17:23Z",
       "updated_at": "2026-12-29T22:17:39Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_386.msix"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 17863619,
       "digest": "sha256:44530303781841dad7cf90d7d67a693b53aec0815fca92c66688b8ce74e80667",
-      "download_count": 6,
+      "download_count": 16,
       "created_at": "2026-12-29T22:17:11Z",
       "updated_at": "2026-12-29T22:17:23Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.msix"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 17024599,
       "digest": "sha256:e13386541e50c863de813816fc94504fecbe3e086bb1fd8c2c6ede2b517bd243",
-      "download_count": 377,
+      "download_count": 2026,
       "created_at": "2026-12-29T22:15:57Z",
       "updated_at": "2026-12-29T22:16:10Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 253044,
       "digest": "sha256:3a5ab71b62955c274a2f4d430230dd1026013a1d06764c081d9bb2d48b4f28e4",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-29T22:18:22Z",
       "updated_at": "2026-12-29T22:18:23Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_amd64.zip.sbom.json"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 15964779,
       "digest": "sha256:23e7f1397d4ae82bd892cb7e27177991bd83c043b872d662ad8b998f5a0663f7",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-29T22:17:12Z",
       "updated_at": "2026-12-29T22:17:15Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.msix"
@@ -3847,7 +3847,7 @@
       "state": "uploaded",
       "size": 15215941,
       "digest": "sha256:66d3aa4f083dd7f970965dc5740a0bbbd6d2d26e839fd49e26fea80facf6df27",
-      "download_count": 33,
+      "download_count": 108,
       "created_at": "2026-12-29T22:16:13Z",
       "updated_at": "2026-12-29T22:16:17Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.zip"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 253044,
       "digest": "sha256:e1b10c856027787551c39f3a8efd3b1def708de7be946d2a071b3b57ac18ab5e",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-29T22:18:26Z",
       "updated_at": "2026-12-29T22:18:27Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_arm64.zip.sbom.json"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 16458948,
       "digest": "sha256:4614fbdb96c44d4652ec3ccc24f47f18bea9b3453e2015fccd050e41c82e30c1",
-      "download_count": 29,
+      "download_count": 94,
       "created_at": "2026-12-29T22:15:58Z",
       "updated_at": "2026-12-29T22:16:11Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_i386.zip"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 252881,
       "digest": "sha256:ac8314c27e64160fe9a2ad0a87ce89562975a997917477af094dfbf57b694722",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-29T22:18:23Z",
       "updated_at": "2026-12-29T22:18:24Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_windows_i386.zip.sbom.json"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 178,
       "digest": "sha256:b0dabc5b39f58d3727ab47974c0ca218d15d71d164dfee2515f9c13f3a13fc2a",
-      "download_count": 126,
+      "download_count": 1066,
       "created_at": "2026-12-29T22:18:32Z",
       "updated_at": "2026-12-29T22:18:32Z",
       "browser_download_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_cosign.pub"
@@ -4002,8 +4002,8 @@
   "body": "## Changelog\n### Features\n* a3c5bc07d5b5fe9ef8da0ffd5844f217d5235353 feat: Add source path completions when --source-path is set\n* 984d47ddc38ff783791933cd40c1b749d97ea136 feat: Switch to github.com/betterleaks/betterleaks/v2\n### Fixes\n* ee91d145b305b274d5177a6fceb3d5fa73a3966d fix: Do not leave terminal in raw mode after cached HTTP requests\n* 4879fed313fe0f59c46a58df6ec2ee4aee764fed fix: Return an error for unknown fields in TOML externals\n* a0c2274da42e28b609ea54f74398f3e6361d5e18 fix: Remove undocumented RIPEMD-160 support\n* ebbf5467539d27017b8c181932109b2941164aaf fix: Create implicit parent dirs for git-repo externals in add command\n* 6ba7fcec706bedcfe5ed3b01b44bf4eb79838e21 fix: Handle Windows drive letters in cache paths\n* c432110360e8525d3069f04802a3fd3ac745b792 fix: Make handling of untrusted paths more robust\n### Documentation\n* bb1cc8a195fba97edefcc96073d6ae7cc96202f9 docs: Add link to article\n* 419c270f2195cb215cd50a503d288df9862d130f docs: Add MSYS2 installation instructions\n* 161b999ddd8ef3a090ae7b2083540f7e1cbe4e2a docs: Add links to articles\n* 0864980dd77b5f2fbe510c716be7df39a9977c96 docs: Add link to article\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/twpayne/chezmoi/releases/503101706/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 3,
+    "+1": 3,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
